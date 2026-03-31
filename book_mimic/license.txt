@@ -1,0 +1,11 @@
+Model Information:
+* title:	Book Mimic
+* source:	https://sketchfab.com/3d-models/book-mimic-e774f29692d948c596944d5b0b902508
+* author:	soidev (https://sketchfab.com/soidev)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Book Mimic" (https://sketchfab.com/3d-models/book-mimic-e774f29692d948c596944d5b0b902508) by soidev (https://sketchfab.com/soidev) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

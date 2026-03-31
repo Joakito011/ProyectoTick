@@ -1,0 +1,11 @@
+Model Information:
+* title:	Walking Nose
+* source:	https://sketchfab.com/3d-models/walking-nose-9c9bbdc33c9641c28dc524bc5eab3b4f
+* author:	rhesus90 (https://sketchfab.com/rhesus90)
+
+Model License:
+* license type:	CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
+* requirements:	Author must be credited. No commercial use. Modified versions must have the same license.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Walking Nose" (https://sketchfab.com/3d-models/walking-nose-9c9bbdc33c9641c28dc524bc5eab3b4f) by rhesus90 (https://sketchfab.com/rhesus90) licensed under CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)

@@ -1,0 +1,11 @@
+Model Information:
+* title:	Bee
+* source:	https://sketchfab.com/3d-models/bee-d409a29997d34f6b82f2f1c2086ee4aa
+* author:	ArachnoBoy (https://sketchfab.com/vang807)
+
+Model License:
+* license type:	CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)
+* requirements:	Author must be credited. Modified versions must have the same license. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Bee" (https://sketchfab.com/3d-models/bee-d409a29997d34f6b82f2f1c2086ee4aa) by ArachnoBoy (https://sketchfab.com/vang807) licensed under CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)

@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COMUNICA.T - El Arte de la Interacción Humana</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+        <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.2.0/model-viewer.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body class="is-loading">
+
+    <!-- Cursor personalizado avanzado -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-follower"></div>
+    <div class="cursor-trail"></div>
+
+    <!-- Fondo dinámico de partículas -->
+    <canvas id="canvas-network"></canvas>
+    
+    <!-- Fondo de gradiente animado -->
+    <div class="animated-bg"></div>
+    <div class="animated-bg-2"></div>
+    
+    <!-- Efecto de luz dorada flotante -->
+    <div class="floating-light light-1"></div>
+    <div class="floating-light light-2"></div>
+    <div class="floating-light light-3"></div>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <span class="logo-letter">C</span>
+                <span class="logo-letter">O</span>
+                <span class="logo-letter">M</span>
+                <span class="logo-letter">U</span>
+                <span class="logo-letter">N</span>
+                <span class="logo-letter">I</span>
+                <span class="logo-letter">C</span>
+                <span class="logo-letter">A</span>
+                <span class="logo-letter">.</span>
+                <span class="logo-letter">T</span>
+            </div>
+            <div class="loader-line">
+                <div class="loader-progress"></div>
+            </div>
+            <p class="loader-text">Preparando la experiencia...</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="encabezado" id="header">
+        <div class="header-inner">
+            <div class="logo">
+                Full <span class="destacado">Sheriff</span>
+            </div>
+            
+            <nav class="menu-principal" id="menu">
+                <ul>
+                    <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li><a href="#elementos" class="nav-link">Elementos</a></li>
+                    <li><a href="#modelos" class="nav-link">Modelos</a></li>
+                    <li><a href="#sentidos" class="nav-link">Sentidos</a></li>
+                    <li><a href="#autores" class="nav-link">Autores</a></li>
+                    <li><a href="pagina2.html" class="nav-link">Página 2</a></li>
+                </ul>
+            </nav>
+
+            <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema">
+                <i class="fas fa-sun"></i>
+                <i class="fas fa-moon"></i>
+                <span class="toggle-slider"></span>
+            </button>
+
+            <button class="menu-toggle" id="btn-menu" aria-label="Abrir menú">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="hero" id="inicio">
+        <div class="hero-bg-overlay"></div>
+        <img src="https://images.unsplash.com/photo-1549492167-93049b49f96c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Fondo" class="hero-bg-img" id="hero-img">
+        <div class="hero-contenido">
+            <p class="subtitulo reveal-text">TEORÍA DE LA INFORMACIÓN</p>
+            <h1 class="titulo-principal reveal-text delay-1">EL MODELO DE LA<br>COMUNICACIÓN HUMANA</h1>
+            <a href="#elementos" class="btn-explorar reveal-text delay-2">
+                <span>Descubrir más</span>
+                <i class="fas fa-arrow-down"></i>
+            </a>
+        </div>
+        <div class="hero-particles" id="hero-particles"></div>
+        <div class="hero-shimmer"></div>
+    </main>
+
+    <!-- Sección Visión General -->
+    <section class="seccion-vision" id="elementos">
+        <div class="section-inner scroll-reveal">
+            <div class="texto-principal content-box">
+                <h3 class="heading-playfair">Modelo de comunicación</h3>
+                <div class="divider"></div>
+                <p>Según el libro de Denis McQuail "Mass Communication Theory", "un modelo es una representación selectiva en forma verbal o esquemática de algún aspecto del proceso dinámico de la comunicación de masas".</p>
+                <p>En otras palabras, los modelos de comunicación nos brindan una representación visual de los diferentes aspectos de una situación de comunicación.</p>
+                <p>Dado que la comunicación es un proceso complejo, a menudo resulta complicado determinar dónde comienza y termina una conversación. Ahí es donde entran los modelos de comunicación: para simplificar el proceso de comprensión de la comunicación.</p>
+                <p>Algunos modelos son más detallados que otros, pero incluso los más elaborados no pueden representar perfectamente lo que sucede en un encuentro de comunicación.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Modelos Grid -->
+    <section class="section-modelos" id="modelos">
+        <div class="section-inner">
+            <div class="texto-principal scroll-reveal text-center">
+                <h2 class="heading-playfair">Los 8 principales modelos de comunicación</h2>
+                <p class="subtitle-text">Hay 8 modelos principales de comunicación, divididos en 3 categorías:</p>
+            </div>
+            
+            <div class="container-modelos-grid">
+                <div class="columna-modelo scroll-reveal hover-card">
+                    <div class="icon-modelo"><i class="fas fa-arrow-right"></i></div>
+                    <h3>1. Modelos Lineales</h3>
+                    <p>Observan solo la comunicación unidireccional. Los más destacados son:</p>
+                    <ul class="lista-custom">
+                        <li>El modelo de Aristóteles <span class="sub-detail">(Obra: Retórica)</span></li>
+                        <li>El modelo de Lasswell</li>
+                        <li>El modelo de Shannon-Weaver</li>
+                        <li>El modelo S-M-C-R de Berlo</li>
+                    </ul>
+                </div>
+
+                <div class="columna-modelo scroll-reveal hover-card delay-1">
+                    <div class="icon-modelo"><i class="fas fa-arrows-alt-h"></i></div>
+                    <h3>2. Modelos Interactivos</h3>
+                    <p>Analizan la comunicación bidireccional. Estos son los siguientes:</p>
+                    <ul class="lista-custom">
+                        <li>El modelo de Osgood-Schramm</li>
+                        <li>El modelo de Westley-MacLean</li>
+                    </ul>
+                </div>
+
+                <div class="columna-modelo scroll-reveal hover-card delay-2">
+                    <div class="icon-modelo"><i class="fas fa-sync-alt"></i></div>
+                    <h3>3. Modelos Transaccionales</h3>
+                    <p>Comunicación bidireccional donde el mensaje se vuelve complejo:</p>
+                    <ul class="lista-custom">
+                        <li>El modelo transaccional de Barnlund</li>
+                        <li>El modelo helicoidal de Dance</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modelo Lineal - Shannon-Weaver -->
+    <section class="section-modelos-lineales">
+        <div class="section-inner scroll-reveal">
+            <div class="texto-principal content-box dark-box">
+                <h2 class="heading-playfair color-accent">Modelos lineales</h2>
+                <h3>El modelo de comunicación de Shannon-Weaver</h3>
+                <p>El Modelo de Shannon-Weaver (Lineal) Conocido como la "madre de todos los modelos", nació en 1948 con un enfoque puramente técnico y matemático. Define la comunicación como una transmisión de información lineal: un emisor codifica un mensaje y lo envía a través de un canal hacia un receptor.</p>
+                
+                <div class="elementos-clave">
+                    <div class="elemento float-anim">El canal</div>
+                    <div class="elemento float-anim delay-1">El remitente</div>
+                    <div class="elemento float-anim delay-2">El receptor</div>
+                </div>
+
+                <p>Su gran aporte es el concepto de "ruido" (cualquier interferencia que distorsione el mensaje). Es un modelo frío porque no le interesa el significado, sino que el paquete de datos llegue intacto de un punto A a un punto B.</p>
+                <p class="destacado-ruido">Shannon-Weaver.</p>
+            </div>
+            
+            <!-- Animación 2D del Modelo Lineal -->
+            <div class="animacion-modelo-container">
+                <h4 class="animacion-titulo">Representación Visual - Modelo Lineal</h4>
+                <div class="modelo-lineal-animacion" id="modelo-lineal-animacion">
+                    <div class="ml-emisor">
+                        <div class="ml-icon"><i class="fas fa-broadcast-tower"></i></div>
+                        <span>Emisor</span>
+                    </div>
+                    <div class="ml-linea">
+                        <div class="ml-mensaje">Mensaje</div>
+                        <div class="ml-ruido"><i class="fas fa-bolt"></i> RUIDO</div>
+                    </div>
+                    <div class="ml-receptor">
+                        <div class="ml-icon"><i class="fas fa-satellite-dish"></i></div>
+                        <span>Receptor</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modelo Interactivo - Westley-MacLean -->
+    <section class="section-modelos-interactivos">
+        <div class="section-inner scroll-reveal">
+            <div class="content-box">
+                <h2 class="heading-playfair color-accent">Modelos interactivos</h2>
+                <h3>El modelo de comunicación de Westley-MacLean</h3>
+                <p>Modelo de Westley-MacLean (Interactivo) Propuesto en 1957, este modelo rompe la linealidad al introducir el feedback (retroalimentación) y el entorno. Lo más importante aquí es la figura del "Gatekeeper" (seleccionador).</p>
+                
+                <div class="animacion-modelo-container">
+                    <h4 class="animacion-titulo">Representación Visual - Modelo Interactivo</h4>
+                    <div class="modelo-interactivo-animacion" id="modelo-interactivo-animacion">
+                        <div class="mi-entorno">
+                            <i class="fas fa-globe"></i>
+                            <span>Entorno</span>
+                        </div>
+                        <div class="mi-flecha-entorno">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                        <div class="mi-gatekeeper">
+                            <div class="mi-gk-icon"><i class="fas fa-filter"></i></div>
+                            <span>Gatekeeper</span>
+                        </div>
+                        <div class="mi-ciclo">
+                            <div class="mi-emisor">
+                                <i class="fas fa-user"></i>
+                                <span>Emisor</span>
+                            </div>
+                            <div class="mi-flechas">
+                                <i class="fas fa-exchange-alt"></i>
+                            </div>
+                            <div class="mi-receptor">
+                                <i class="fas fa-user"></i>
+                                <span>Receptor</span>
+                            </div>
+                        </div>
+                        <div class="mi-feedback">
+                            <span>Feedback</span>
+                            <i class="fas fa-redo"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <p>Es interactivo porque entiende que el receptor responde y que esa respuesta modifica la siguiente conducta del emisor.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modelo Transaccional - Barnlund -->
+    <section class="section-modelo-transaccionales">
+        <div class="section-inner scroll-reveal">
+            <div class="content-box dark-box">
+                <h2 class="heading-playfair color-accent">Modelos transaccionales</h2>
+                <h3>Modelo Transaccional de Barnlund</h3>
+                <p>Desarrollado en 1970, es el más complejo y realista. Aquí no hay un "emisor" y un "receptor" turnándose, sino que ambos son comunicadores simultáneos. Mientras yo hablo, tú haces gestos; yo decodifico tus gestos mientras codifico mis palabras.</p>
+                
+                <div class="animacion-modelo-container">
+                    <h4 class="animacion-titulo">Representación Visual - Modelo Transaccional</h4>
+                    <div class="modelo-transaccional-animacion" id="modelo-transaccional-animacion">
+                        <div class="mt-centro">
+                            <div class="mt-nucleo">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <div class="mt-orbita">
+                                <div class="mt-persona mt-p1">
+                                    <i class="fas fa-user"></i>
+                                    <div class="mt-senales">
+                                        <span class="mt-senal">Verbal</span>
+                                        <span class="mt-senal">Gestual</span>
+                                    </div>
+                                </div>
+                                <div class="mt-persona mt-p2">
+                                    <i class="fas fa-user"></i>
+                                    <div class="mt-senales">
+                                        <span class="mt-senal">Verbal</span>
+                                        <span class="mt-senal">Gestual</span>
+                                    </div>
+                                </div>
+                                <div class="mt-conexion">
+                                    <i class="fas fa-link"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-label">Comunicación Simultánea</div>
+                    </div>
+                </div>
+                
+                <p>Es como un baile donde ambos se mueven al mismo tiempo.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ejemplos Ámbito Escolar -->
+    <section class="ejemplo1-ambito-escolar">
+        <div class="section-inner scroll-reveal">
+            <div class="content-box">
+                <div class="ejemplos-header">
+                    <h2>¿Para qué servirían los distintos modelos de comunicación en diferentes ámbitos?</h2>
+                </div>
+                <h2 class="heading-playfair color-accent">Ejemplos sobre ámbito escolar</h2>
+                
+                <div class="tarjeta-ambito">
+                    <h4><i class="fas fa-school"></i> Ámbito escolar</h4>
+                    <p>Es el espacio de formación donde la comunicación busca la transferencia de conocimiento, la socialización y el cumplimiento de normas académicas.</p>
+                </div>
+                
+                <div class="ejemplo-grid">
+                    <div class="ejemplo-card">
+                        <h3><i class="fas fa-arrow-right"></i> Ejemplo con el modelo de Shannon-Weaver</h3>
+                        <p>El director anuncia por los altavoces de la escuela que las clases se suspenden por lluvia. Es un mensaje lineal, no hay espacio para preguntas inmediatas y el ruido podría ser el griterío de los alumnos que impide oír el anuncio.</p>
+                    </div>
+                    <div class="ejemplo-card">
+                        <h3><i class="fas fa-arrows-alt-h"></i> Ejemplo con el modelo de Westley-MacLean</h3>
+                        <p>Un profesor prepara una clase sobre el cambio climático basándose en artículos científicos que él seleccionó (él actúa como gatekeeper). Durante la clase, los alumnos hacen preguntas y el profesor ajusta su explicación según el interés mostrado (feedback).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ejemplos Ámbito Laboral -->
+    <section class="ejemplo2-ambito-laboral">
+        <div class="section-inner scroll-reveal">
+            <div class="content-box dark-box">
+                <h2 class="heading-playfair color-accent">Ejemplos sobre Ámbito Laboral</h2>
+                
+                <div class="tarjeta-ambito">
+                    <h4><i class="fas fa-briefcase"></i> Ámbito laboral</h4>
+                    <p>Es el intercambio de mensajes dentro de una organización para coordinar tareas, alcanzar objetivos comerciales y mantener la jerarquía o cultura empresarial.</p>
+                </div>
+                
+                <div class="ejemplo-grid">
+                    <div class="ejemplo-card">
+                        <h3><i class="fas fa-sync-alt"></i> Ejemplo con el modelo de Barnlund (Transaccional)</h3>
+                        <p>Una reunión de lluvia de ideas por videollamada para un nuevo logo. Mientras el diseñador explica su idea, ve las caras de duda de los jefes y corrige su discurso en el acto; los jefes asienten y el flujo de ideas es constante y simultáneo.</p>
+                    </div>
+                    <div class="ejemplo-card">
+                        <h3><i class="fas fa-arrow-right"></i> Ejemplo con el modelo de Shannon-Weaver</h3>
+                        <p>El departamento de Recursos Humanos envía un correo masivo a toda la empresa con el nuevo manual de conducta. El emisor envía, el canal es el email, y el objetivo es que la información llegue sin alteraciones a los empleados.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ejemplos Ámbito Vida Cotidiana -->
+    <section class="ejemplo3-ambito-Vida_Cotidiana">
+        <div class="section-inner scroll-reveal">
+            <div class="content-box">
+                <h2 class="heading-playfair color-accent">Ejemplos sobre Ámbito Vida Cotidiana</h2>
+                
+                <div class="tarjeta-ambito">
+                    <h4><i class="fas fa-home"></i> Ámbito vida cotidiana</h4>
+                    <p>Son las interacciones informales, afectivas y sociales que ocurren en el día a día, donde la carga emocional y la interpretación personal son protagonistas.</p>
+                </div>
+                
+                <div class="ejemplo-grid">
+                    <div class="ejemplo-card">
+                        <h3><i class="fas fa-arrows-alt-h"></i> Ejemplo con el modelo de Westley-MacLean</h3>
+                        <p>Estás en un grupo de WhatsApp de amigos. Alguien envía un link de una noticia sobre un concierto (filtra información del entorno). Los demás reaccionan con emojis y mensajes, lo que determina si el grupo decide ir o no (interacción basada en feedback).</p>
+                    </div>
+                    <div class="ejemplo-card">
+                        <h3><i class="fas fa-sync-alt"></i> Ejemplo con el modelo de Barnlund</h3>
+                        <p>Una discusión de pareja sobre quién debía lavar los platos. No es solo lo que dicen ("Tú siempre te olvidas"), sino el tono de voz, la postura corporal y el silencio del otro. Ambos están comunicando frustración y recibiendo señales del otro constantemente al mismo tiempo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Sentidos - Introducción -->
+    <section class="sentidos-seres-vivos-definicion" id="sentidos">
+        <div class="section-inner scroll-reveal">
+            <div class="content-box dark-box">
+                <h2 class="heading-playfair color-accent">Los sentidos de los seres vivos</h2>
+                <h3>El concepto clave: La Transducción Sensorial</h3>
+                <p>Para entender los sentidos, primero debemos entender qué hacen realmente. Un sentido no es solo "ver" u "oír"; es un proceso de transducción.</p>
+                
+                <div class="transduccion-card">
+                    <h4><i class="fas fa-exchange-alt"></i> Definición:</h4>
+                    <p>La transducción es el proceso por el cual una célula receptora (como las de la retina o la piel) convierte una energía física o química (luz, presión, moléculas) en una señal eléctrica que el cerebro pueda entender. Sin este "traductor", el cerebro sería incapaz de procesar el mundo.</p>
+                </div>
+                
+                <h3>Los 5 Sentidos "Clásicos" (Exterocepción)</h3>
+                <p>Son los encargados de captar lo que sucede fuera de nosotros. Aunque son conocidos, su funcionamiento es fascinante:</p>
+            </div>
+        </div>
+    </section>       
+    
+    <!-- Sentido de la VISTA - Modelo 3D Complejo -->
+    <section class="sentidos-seres-vivos-vista">
+        <div class="section-inner scroll-reveal">
+            <div class="content-box sentido-box">
+                <div class="sentido-info">
+                    <h2 class="heading-playfair"><i class="fas fa-eye"></i> Sentido de la vista</h2>
+                    <p>Capta ondas electromagnéticas (luz) a través de los conos y bastones en la retina. Es el sentido dominante en humanos, ocupando casi el <span class="highlight">30% de la corteza cerebral</span>.</p>
+                    <div class="sentido-detalles">
+                        <div class="detalle-item">
+                            <i class="fas fa-bullseye"></i>
+                            <span>Conos: Colores</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-adjust"></i>
+                            <span>Bastones: Luz/Oscuridad</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-brain"></i>
+                            <span>Corteza Visual</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="animacion-3d-container vista-container">
+                    <model-viewer 
+
+                            src="the_eye_of_the_tide_description_wip/scene.gltf" 
+                            auto-rotate 
+                            camera-controls 
+                            loading="lazy"
+                            double-sided
+                            shadow-intensity="0" 
+                            shadow-softness="1" 
+                            exposure="1.2" 
+                            environment-image="neutral"
+                            autoplay>
+                        </model-viewer>
+                    
+                    <div class="animacion-controles">
+                        <p><i class="fas fa-hand-pointer"></i> Arrastra para rotar</p>
+                        <p><i class="fas fa-search-plus"></i> Scroll para zoom</p>
+                        <p><i class="fas fa-sync"></i> Auto-rotación activa</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sentido del OÍDO - Modelo 3D Complejo -->
+    <section class="sentidos-seres-vivos-oido">
+        <div class="section-inner scroll-reveal">
+            <div class="content-box dark-box sentido-box">
+                <div class="sentido-info">
+                    <h2 class="heading-playfair"><i class="fas fa-ear-listen"></i> Sentido auditivo (Mecanorrecepción)</h2>
+                    <p>Detecta vibraciones en el aire. El oído interno convierte esas ondas mecánicas en impulsos nerviosos. También es responsable de nuestra percepción del tono y el volumen.</p>
+                    <div class="sentido-detalles">
+                        <div class="detalle-item">
+                            <i class="fas fa-wave-square"></i>
+                            <span>Ondas Sonoras</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-drum"></i>
+                            <span>Tímpano</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-volume-up"></i>
+                            <span>Cóclea</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="animacion-3d-container oido-container">
+                        <model-viewer 
+                            src="gretakampfund_1946_-_wolf._old_blood/scene.gltf" 
+                            auto-rotate 
+                            camera-controls 
+                            loading="lazy"
+                            double-sided
+                            shadow-intensity="0" 
+                            shadow-softness="1" 
+                            exposure="1.2" 
+                            environment-image="neutral"
+                            autoplay>
+                        </model-viewer>
+                    <div class="animacion-controles">
+                        <p><i class="fas fa-hand-pointer"></i> Arrastra para rotar</p>
+                        <p><i class="fas fa-search-plus"></i> Scroll para zoom</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sentido del TACTO - Modelo 3D Complejo -->
+    <section class="sentidos-seres-vivos-tacto">
+        <div class="section-inner scroll-reveal">
+            <div class="content-box sentido-box">
+                <div class="sentido-info">
+                    <h2 class="heading-playfair"><i class="fas fa-hand-point-up"></i> Sentido del tacto (Somatosensorial)</h2>
+                    <p>No es un solo sentido, sino un grupo de receptores en la piel que detectan <span class="highlight">presión, textura, temperatura y vibración</span>.</p>
+                    <div class="sentido-detalles">
+                        <div class="detalle-item">
+                            <i class="fas fa-fingerprint"></i>
+                            <span>Termorreceptores</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-compress-arrows-alt"></i>
+                            <span>Mecanorreceptores</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            <span>Nociceptores</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="animacion-3d-container tacto-container">
+                        <model-viewer 
+                            src="robotic_prosthetic_arm/scene.gltf" 
+                            auto-rotate 
+                            camera-controls 
+                            loading="lazy"
+                            double-sided
+                            shadow-intensity="0" 
+                            shadow-softness="1" 
+                            exposure="1.2" 
+                            environment-image="neutral"
+                            autoplay>
+                        </model-viewer>
+                    <div class="animacion-controles">
+                        <p><i class="fas fa-hand-pointer"></i> Arrastra para rotar</p>
+                        <p><i class="fas fa-search-plus"></i> Scroll para zoom</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sentido del OLFATO - Modelo 3D Complejo -->
+    <section class="sentidos-seres-vivos-olfato">
+        <div class="section-inner scroll-reveal">
+            <div class="content-box dark-box sentido-box">
+                <div class="sentido-info">
+                    <h2 class="heading-playfair"><i class="fas fa-wind"></i> Sentido del olfato (Quimiorrecepción)</h2>
+                    <p>Detecta moléculas químicas volátiles. Es el sentido más ligado a la <span class="highlight">memoria y las emociones</span>, ya que su información viaja directamente al sistema límbico.</p>
+                    <div class="sentido-detalles">
+                        <div class="detalle-item">
+                            <i class="fas fa-atom"></i>
+                            <span>Moléculas</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-head-side-virus"></i>
+                            <span>Bulbo Olfativo</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-heart"></i>
+                            <span>Sistema Límbico</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="animacion-3d-container olfato-container">
+                        <model-viewer 
+                            src="walking_nose/scene.gltf" 
+                            auto-rotate 
+                            camera-controls 
+                            loading="lazy"
+                            double-sided
+                            shadow-intensity="0" 
+                            shadow-softness="1" 
+                            exposure="1.2" 
+                            environment-image="neutral"
+                            autoplay>
+                        </model-viewer>
+                    <div class="animacion-controles">
+                        <p><i class="fas fa-hand-pointer"></i> Arrastra para rotar</p>
+                        <p><i class="fas fa-search-plus"></i> Scroll para zoom</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sentido del GUSTO - Modelo 3D Complejo MEJORADO -->
+    <section class="sentidos-seres-vivos-gusto">
+        <div class="section-inner scroll-reveal">
+            <div class="content-box sentido-box">
+                <div class="sentido-info">
+                    <h2 class="heading-playfair"><i class="fas fa-cookie-bite"></i> Sentido del gusto</h2>
+                    <p>Detecta sustancias disueltas en la saliva. Trabajando junto al olfato, crea lo que llamamos <span class="highlight">"sabor"</span>. Las papilas gustativas en la lengua contienen los receptores para cada sabor básico.</p>
+                    <div class="sentido-detalles">
+                        <div class="detalle-item sabor-dulce">
+                            <i class="fas fa-candy-cane"></i>
+                            <span>Dulce</span>
+                        </div>
+                        <div class="detalle-item sabor-acido">
+                            <i class="fas fa-lemon"></i>
+                            <span>Ácido</span>
+                        </div>
+                        <div class="detalle-item sabor-picante">
+                            <i class="fas fa-pepper-hot"></i>
+                            <span>Picante</span>
+                        </div>
+                        <div class="detalle-item sabor-salado">
+                            <i class="fas fa-tint"></i>
+                            <span>Salado</span>
+                        </div>
+                        <div class="detalle-item sabor-amargo">
+                            <i class="fas fa-mug-hot"></i>
+                            <span>Amargo</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="animacion-3d-container gusto-container">
+                        <model-viewer 
+                            src="book_mimic/scene.gltf" 
+                            auto-rotate 
+                            camera-controls 
+                            loading="lazy"
+                            double-sided
+                            shadow-intensity="0" 
+                            shadow-softness="1" 
+                            exposure="1.2" 
+                            environment-image="neutral">
+                        </model-viewer>
+                    <div class="animacion-controles">
+                        <p><i class="fas fa-hand-pointer"></i> Arrastra para rotar</p>
+                        <p><i class="fas fa-search-plus"></i> Scroll para zoom</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sentidos Ocultos -->
+    <section class="sentidos-seres-vivos-ocultos-modernos">
+        <div class="section-inner scroll-reveal">
+            <div class="content-box dark-box">
+                <h2 class="heading-playfair color-accent">Los sentidos ocultos (Modernos)</h2>
+                <p>La ciencia actual reconoce que el ser humano tiene entre <span class="highlight">9 y 21 sentidos</span>, dependiendo de la clasificación. Los más destacados son:</p>
+                
+                <div class="sentidos-ocultos-grid">
+                    <div class="sentido-oculto-card">
+                        <div class="so-icon"><i class="fas fa-street-view"></i></div>
+                        <h3>Propiocepción</h3>
+                        <p>Es el sentido que te permite saber dónde están tus extremidades sin mirarlas. Los receptores están en tus músculos y articulaciones.</p>
+                    </div>
+                    <div class="sentido-oculto-card">
+                        <div class="so-icon"><i class="fas fa-balance-scale"></i></div>
+                        <h3>Equilibriocepción</h3>
+                        <p>Ubicado en el sistema vestibular del oído interno; nos permite mantener la postura y no caernos.</p>
+                    </div>
+                    <div class="sentido-oculto-card">
+                        <div class="so-icon"><i class="fas fa-heartbeat"></i></div>
+                        <h3>Nocicepción</h3>
+                        <p>La percepción del dolor. Es un sistema de alarma vital que indica daño en los tejidos.</p>
+                    </div>
+                    <div class="sentido-oculto-card">
+                        <div class="so-icon"><i class="fas fa-thermometer-half"></i></div>
+                        <h3>Termorrecepción</h3>
+                        <p>La capacidad de sentir el calor o el frío extremo.</p>
+                    </div>
+                    <div class="sentido-oculto-card">
+                        <div class="so-icon"><i class="fas fa-lungs"></i></div>
+                        <h3>Interocepción</h3>
+                        <p>El sentido que te dice si tienes hambre, sed, sueño o si tu corazón late rápido. Es la "escucha" interna del cuerpo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Sentidos de Otros Seres Vivos -->
+    <section class="sentidos-destacados-otros-seres-vivos">
+        <div class="section-inner scroll-reveal">
+            <div class="content-box">
+                <h2 class="heading-playfair color-accent">Sentidos destacados en otros seres vivos</h2>
+                <p>En el reino animal, la evolución ha creado sentidos "superdesarrollados" que nosotros ni siquiera podemos imaginar:</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ecolocalización -->
+    <section class="sentidos-destacados-otros-seres-vivos-delfines-murcielagos">
+        <div class="section-inner scroll-reveal">
+            <div class="content-box dark-box sentido-box">
+                <div class="sentido-info">
+                    <h3><i class="fas fa-broadcast-tower"></i> Ecolocalización (Delfines y Murciélagos)</h3>
+                    <p>Emiten ondas sonoras y escuchan el eco para "ver" en la oscuridad total o bajo el agua.</p>
+                </div>
+                <div class="animacion-3d-container ecolocalizacion-container">
+                        <model-viewer 
+                            src="humpback_dolphin/scene.gltf" 
+                            auto-rotate 
+                            loading="lazy"
+                            camera-controls 
+                            double-sided
+                            shadow-intensity="0" 
+                            shadow-softness="1" 
+                            exposure="1.2" 
+                            environment-image="neutral"
+                            autoplay>
+                        </model-viewer>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Magnetorrecepción -->
+    <section class="sentidos-destacados-otros-seres-vivos-aves_migratorias">
+        <div class="section-inner scroll-reveal">
+            <div class="content-box sentido-box">
+                <div class="sentido-info">
+                    <h3><i class="fas fa-compass"></i> Magnetorrecepción (Aves migratorias)</h3>
+                    <p>Poseen una especie de <span class="highlight">"brújula biológica"</span> que les permite sentir el campo magnético de la Tierra para orientarse en viajes de miles de kilómetros.</p>
+                </div>
+                <div class="animacion-3d-container magnetorrecepcion-container">
+                        <model-viewer 
+                            src="animated_bird_pigeon/scene.gltf" 
+                            auto-rotate 
+                            camera-controls 
+                            loading="lazy"
+                            double-sided
+                            shadow-intensity="0" 
+                            shadow-softness="1" 
+                            exposure="1.2" 
+                            environment-image="neutral"
+                            autoplay>
+                        </model-viewer>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Electrorrecepción -->
+    <section class="sentidos-destacados-otros-seres-vivos-tiburon">
+        <div class="section-inner scroll-reveal">
+            <div class="content-box dark-box sentido-box">
+                <div class="sentido-info">
+                    <h3><i class="fas fa-bolt"></i> Electrorrecepción (Tiburones)</h3>
+                    <p>Pueden detectar los <span class="highlight">minúsculos impulsos eléctricos</span> que generan los músculos de sus presas al moverse.</p>
+                </div>
+                <div class="animacion-3d-container electrorrecepcion-container">
+                        <model-viewer 
+                            src="megalodon/scene.gltf" 
+                            auto-rotate 
+                            camera-controls
+                            loading="lazy" 
+                            double-sided
+                            shadow-intensity="0" 
+                            shadow-softness="1" 
+                            exposure="1.2" 
+                            environment-image="neutral"
+                            autoplay>
+                        </model-viewer>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feromonas -->
+    <section class="sentidos-destacados-otros-seres-vivos-abejas">
+        <div class="section-inner scroll-reveal">
+            <div class="content-box sentido-box">
+                <div class="sentido-info">
+                    <h3><i class="fas fa-bee"></i> Comunicación por feromonas (Abejas)</h3>
+                    <p>Ven colores que los humanos no podemos percibir, lo que les ayuda a encontrar néctar en las flores que parecen planas para nosotros.</p>
+                </div>
+                <div class="animacion-3d-container feromonas-container">
+                        <model-viewer 
+                            src="bee/scene.gltf" 
+                            auto-rotate 
+                            loading="lazy"
+                            camera-controls 
+                            double-sided
+                            shadow-intensity="0" 
+                            shadow-softness="1" 
+                            exposure="1.2" 
+                            environment-image="neutral"
+                            autoplay>
+                        </model-viewer>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE AUTORES - ESPECTACULAR -->
+
+    
+    <!-- Footer Mejorado - Universo Dinámico -->
+    <footer class="footer-creativo" id="contacto">
+
+        
+        <div class="footer-container scroll-reveal">
+            <div class="footer-main">
+                <div class="footer-info">
+                    <h3 class="heading-playfair footer-logo">COMUNICA.T</h3>
+                    <p>Explorando las bases de la interacción humana desde una perspectiva moderna y secuencial.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="#inicio"><i class="fas fa-chevron-right"></i> Inicio</a></li>
+                        <li><a href="#elementos"><i class="fas fa-chevron-right"></i> Elementos</a></li>
+                        <li><a href="#modelos"><i class="fas fa-chevron-right"></i> Modelos</a></li>
+                        <li><a href="#sentidos"><i class="fas fa-chevron-right"></i> Sentidos</a></li>
+                        <li><a href="#autores"><i class="fas fa-chevron-right"></i> Autores</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Conectar</h4>
+                    <div class="iconos-footer">
+                        <a href="#" class="social-btn" data-tooltip="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-btn" data-tooltip="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-btn" data-tooltip="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-btn" data-tooltip="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <div class="copyright-content">
+                <p>© 2026 Full Sheriff - Proyecto Escolar de Comunicación. Diseñado con intención.</p>
+                <div class="footer-decoration">
+                    <span class="fd-dot"></span>
+                    <span class="fd-dot"></span>
+                    <span class="fd-dot"></span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón volver arriba -->
+    <button class="back-to-top" id="back-to-top" aria-label="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

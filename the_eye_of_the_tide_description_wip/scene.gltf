@@ -1,0 +1,746 @@
+{
+  "accessors": [
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1379,
+      "max": [
+        1.2721643447875977,
+        7.262805938720703,
+        1.410680890083313
+      ],
+      "min": [
+        -2.4674854278564453,
+        -0.16035830974578857,
+        -2.859341621398926
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "byteOffset": 16548,
+      "componentType": 5126,
+      "count": 1379,
+      "max": [
+        0.9999960064888,
+        1.0,
+        0.9999996423721313
+      ],
+      "min": [
+        -0.9999960064888,
+        -1.0,
+        -0.9999994039535522
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 1379,
+      "max": [
+        0.9999960064888,
+        1.0,
+        0.9999960064888,
+        1.0
+      ],
+      "min": [
+        -0.9999959468841553,
+        -1.0,
+        -0.9999960064888,
+        -1.0
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1379,
+      "max": [
+        0.9890929460525513,
+        0.984100341796875
+      ],
+      "min": [
+        0.008294105529785156,
+        0.007387399673461914
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5125,
+      "count": 4440,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 12,
+      "max": [
+        23.189102172851563,
+        3.780729866003675e-15,
+        0.26606816053390503,
+        0.0,
+        1.3137875729267619e-14,
+        23.189102172851563,
+        23.187576293945313,
+        0.0,
+        18.118101119995117,
+        5.974437056188719e-10,
+        23.189102172851563,
+        0.0,
+        31.282245635986328,
+        0.1630934476852417,
+        20.31658935546875,
+        1.0
+      ],
+      "min": [
+        -23.189102172851563,
+        -23.187576293945313,
+        -18.118101119995117,
+        0.0,
+        -1.2440012907321326e-14,
+        0.23666369915008545,
+        -23.187894821166992,
+        0.0,
+        -23.189102172851563,
+        -23.187894821166992,
+        -21.957334518432617,
+        0.0,
+        -39.16863250732422,
+        -95.58233642578125,
+        -131.9359893798828,
+        1.0
+      ],
+      "type": "MAT4"
+    },
+    {
+      "bufferView": 0,
+      "componentType": 5123,
+      "count": 1379,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "byteOffset": 22064,
+      "componentType": 5126,
+      "count": 1379,
+      "max": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 181,
+      "max": [
+        8.0
+      ],
+      "min": [
+        2.0
+      ],
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5126,
+      "count": 181,
+      "max": [
+        7.262775421142578,
+        3.1510910987854004,
+        28.631389617919922
+      ],
+      "min": [
+        -4.605253219604492,
+        -1.9743642807006836,
+        16.50577735900879
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 6,
+      "byteOffset": 724,
+      "componentType": 5126,
+      "count": 181,
+      "max": [
+        8.0
+      ],
+      "min": [
+        2.0
+      ],
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 181,
+      "max": [
+        0.5327882766723633,
+        0.6986835598945618,
+        0.519193172454834,
+        0.5982609987258911
+      ],
+      "min": [
+        -0.5309622287750244,
+        -0.5276135206222534,
+        -0.5200899243354797,
+        -0.49607518315315247
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "byteOffset": 1448,
+      "componentType": 5126,
+      "count": 160,
+      "max": [
+        8.0
+      ],
+      "min": [
+        2.0
+      ],
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "byteOffset": 2896,
+      "componentType": 5126,
+      "count": 160,
+      "max": [
+        -0.5216521620750427,
+        3.4795909655903725e-16,
+        2.439860669813679e-16,
+        0.8531582951545715
+      ],
+      "min": [
+        -0.5583822131156921,
+        3.376345325556158e-16,
+        2.2902129767420976e-16,
+        0.8295838236808777
+      ],
+      "type": "VEC4"
+    }
+  ],
+  "animations": [
+    {
+      "channels": [
+        {
+          "sampler": 0,
+          "target": {
+            "node": 13,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 1,
+          "target": {
+            "node": 13,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 2,
+          "target": {
+            "node": 11,
+            "path": "rotation"
+          }
+        }
+      ],
+      "name": "CINEMA_4D_Main",
+      "samplers": [
+        {
+          "input": 8,
+          "interpolation": "LINEAR",
+          "output": 9
+        },
+        {
+          "input": 10,
+          "interpolation": "LINEAR",
+          "output": 11
+        },
+        {
+          "input": 12,
+          "interpolation": "LINEAR",
+          "output": 13
+        }
+      ]
+    }
+  ],
+  "asset": {
+    "extras": {
+      "author": "legi (https://sketchfab.com/legice)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/the-eye-of-the-tide-description-wip-813e69d4938f42c0b3fec1bb0db6c98c",
+      "title": "The Eye of the Tide (description WIP)"
+    },
+    "generator": "Sketchfab-12.66.0",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 11032,
+      "byteStride": 8,
+      "name": "shortBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 17760,
+      "byteOffset": 11032,
+      "name": "floatBufferViews",
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 11032,
+      "byteOffset": 28792,
+      "byteStride": 8,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 33096,
+      "byteOffset": 39824,
+      "byteStride": 12,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 44128,
+      "byteOffset": 72920,
+      "byteStride": 16,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 768,
+      "byteOffset": 117048,
+      "name": "floatBufferViews"
+    },
+    {
+      "buffer": 0,
+      "byteLength": 2088,
+      "byteOffset": 117816,
+      "name": "floatBufferViews"
+    },
+    {
+      "buffer": 0,
+      "byteLength": 2172,
+      "byteOffset": 119904,
+      "byteStride": 12,
+      "name": "floatBufferViews"
+    },
+    {
+      "buffer": 0,
+      "byteLength": 5456,
+      "byteOffset": 122076,
+      "byteStride": 16,
+      "name": "floatBufferViews"
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 127532,
+      "uri": "scene.bin"
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Material.001_baseColor.png"
+    },
+    {
+      "uri": "textures/Material.001_normal.png"
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "Material.001",
+      "normalTexture": {
+        "index": 1,
+        "texCoord": 1
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.6
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "spawn_Material.001_0",
+      "primitives": [
+        {
+          "attributes": {
+            "JOINTS_0": 6,
+            "NORMAL": 1,
+            "POSITION": 0,
+            "TANGENT": 2,
+            "TEXCOORD_0": 3,
+            "TEXCOORD_1": 3,
+            "WEIGHTS_0": 7
+          },
+          "indices": 4,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.220446049250313e-16,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        2.220446049250313e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Sketchfab_model"
+    },
+    {
+      "children": [
+        2
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "984d2fe0aa4c4450a05d95374fc72e77.fbx"
+    },
+    {
+      "children": [
+        3
+      ],
+      "name": "Object_2"
+    },
+    {
+      "children": [
+        4
+      ],
+      "name": "RootNode"
+    },
+    {
+      "children": [
+        5,
+        7,
+        6,
+        19
+      ],
+      "name": "Object_4"
+    },
+    {
+      "children": [
+        8
+      ],
+      "name": "_rootJoint"
+    },
+    {
+      "matrix": [
+        20.006565800989186,
+        -4.886737881952541e-07,
+        11.72483622203903,
+        0.0,
+        4.216068490232189e-07,
+        23.189102172851555,
+        2.470824480326613e-07,
+        0.0,
+        -11.72483622203903,
+        2.2531062495594404e-18,
+        20.006565800989193,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Object_6"
+    },
+    {
+      "mesh": 0,
+      "name": "Object_7",
+      "skin": 0
+    },
+    {
+      "children": [
+        9,
+        14,
+        15,
+        16,
+        17
+      ],
+      "name": "Bone_00",
+      "rotation": [
+        0.6134425401687622,
+        -0.35169342160224915,
+        0.3510890007019043,
+        0.6137886643409729
+      ],
+      "translation": [
+        1.9085915088653564,
+        0.0,
+        -24.49359130859375
+      ]
+    },
+    {
+      "children": [
+        10
+      ],
+      "name": "glavn_stolp_01",
+      "rotation": [
+        -0.4997537434101105,
+        0.5002462267875671,
+        -0.4997537434101105,
+        0.5002462267875671
+      ],
+      "translation": [
+        -0.1600019484758377,
+        -0.2364298403263092,
+        -0.00023288337979465723
+      ]
+    },
+    {
+      "children": [
+        11
+      ],
+      "name": "dila_s_kletko_02",
+      "rotation": [
+        -0.14847417175769806,
+        0.6913432478904724,
+        0.14847417175769806,
+        0.6913432478904724
+      ],
+      "translation": [
+        -0.08607658743858337,
+        152.6430206298828,
+        0.1600019484758377
+      ]
+    },
+    {
+      "children": [
+        12
+      ],
+      "name": "kletka_swivel_03",
+      "rotation": [
+        -0.5380420684814453,
+        3.4346828669137256e-16,
+        2.357028523808293e-16,
+        0.8429179787635803
+      ],
+      "translation": [
+        4.867217739956686e-13,
+        -8.526512829121202e-14,
+        -49.549232482910156
+      ]
+    },
+    {
+      "children": [
+        13
+      ],
+      "name": "kletka_04",
+      "rotation": [
+        -6.441886520741624e-12,
+        -1.1156851484339647e-11,
+        0.5,
+        0.8660253882408142
+      ],
+      "translation": [
+        -7.105427357601002e-15,
+        -2.1316282072803006e-14,
+        -57.66059112548828
+      ]
+    },
+    {
+      "name": "glava_05",
+      "rotation": [
+        0.4991168677806854,
+        -0.5107026100158691,
+        -0.4892963171005249,
+        0.5006541013717651
+      ],
+      "translation": [
+        1.644906433284632e-11,
+        0.0011039945529773831,
+        20.941722869873047
+      ]
+    },
+    {
+      "name": "skatlica_06",
+      "rotation": [
+        -0.5745173692703247,
+        -0.4120333790779114,
+        0.41162770986557007,
+        0.5750835537910461
+      ],
+      "translation": [
+        -18.074691772460938,
+        19.336721420288086,
+        0.019046669825911522
+      ]
+    },
+    {
+      "name": "skatla_s_sveco_07",
+      "rotation": [
+        -0.003260102355852723,
+        -0.003956593107432127,
+        0.707095742225647,
+        0.7070993185043335
+      ],
+      "translation": [
+        -17.240625381469727,
+        53.33868408203125,
+        -0.1502108871936798
+      ]
+    },
+    {
+      "name": "dila_08",
+      "rotation": [
+        -0.1192428320646286,
+        -0.11217281967401505,
+        0.7212642431259155,
+        0.6730351448059082
+      ],
+      "translation": [
+        -41.106849670410156,
+        -7.20304012298584,
+        -0.1894507259130478
+      ]
+    },
+    {
+      "children": [
+        18
+      ],
+      "name": "volan_09",
+      "rotation": [
+        -0.6670017242431641,
+        0.23393148183822632,
+        -0.2337011694908142,
+        0.6676590442657471
+      ],
+      "translation": [
+        24.68881607055664,
+        31.24677085876465,
+        0.19387158751487732
+      ]
+    },
+    {
+      "name": "Joint_1_010",
+      "rotation": [
+        -2.710505431213761e-20,
+        5.551115123125783e-17,
+        -1.3552527156068805e-20,
+        1.0
+      ],
+      "translation": [
+        1.9031656980514526,
+        60.23343276977539,
+        -28.71858024597168
+      ]
+    },
+    {
+      "name": "spawn",
+      "rotation": [
+        0.0,
+        -0.0,
+        -1.053671194739536e-08,
+        1.0
+      ],
+      "scale": [
+        23.189102172851563,
+        23.189102172851563,
+        23.189102172851563
+      ]
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "skins": [
+    {
+      "inverseBindMatrices": 5,
+      "joints": [
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "skeleton": 5
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ]
+}

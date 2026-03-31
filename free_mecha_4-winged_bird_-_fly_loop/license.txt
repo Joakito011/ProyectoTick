@@ -1,0 +1,11 @@
+Model Information:
+* title:	FREE Mecha 4-Winged Bird - Fly Loop
+* source:	https://sketchfab.com/3d-models/free-mecha-4-winged-bird-fly-loop-ea413d5d5f064f01abc15b337cbdfb37
+* author:	bervync (https://sketchfab.com/bervync)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "FREE Mecha 4-Winged Bird - Fly Loop" (https://sketchfab.com/3d-models/free-mecha-4-winged-bird-fly-loop-ea413d5d5f064f01abc15b337cbdfb37) by bervync (https://sketchfab.com/bervync) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

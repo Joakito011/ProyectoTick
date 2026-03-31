@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"name": "dist",
+			"path": "."
+		},
+		{
+			"name": "eye_implant",
+			"path": "../eye_implant"
+		},
+		{
+			"name": "Kimi_Agent_Eliminar animaciones 3D",
+			"path": "../Kimi_Agent_Eliminar animaciones 3D"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "dist"
+	}
+}

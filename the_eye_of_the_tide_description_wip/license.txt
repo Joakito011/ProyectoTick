@@ -1,0 +1,11 @@
+Model Information:
+* title:	The Eye of the Tide (description WIP)
+* source:	https://sketchfab.com/3d-models/the-eye-of-the-tide-description-wip-813e69d4938f42c0b3fec1bb0db6c98c
+* author:	legi (https://sketchfab.com/legice)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "The Eye of the Tide (description WIP)" (https://sketchfab.com/3d-models/the-eye-of-the-tide-description-wip-813e69d4938f42c0b3fec1bb0db6c98c) by legi (https://sketchfab.com/legice) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
